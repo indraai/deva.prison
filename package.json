@@ -1,0 +1,162 @@
+{
+  "id": "22335065007572573391",
+  "name": "@indra.ai/deva.prison",
+  "version": "0.0.0",
+  "license": "VLA:22335065007572573391 LICENSE.md",
+  "VLA": {
+    "uid": "22335065007572573391",
+    "time": 1776099176426,
+    "iso": "2026-04-13T16:52:56.426Z",
+    "utc": "Mon, 13 Apr 2026 16:52:56 GMT",
+    "date": "Monday, April 13, 2026 - 9:52:56 AM",
+    "license": "44486733861528360966",
+    "fingerprint": "f8BvlmB4Cr79rLQiktAran5+3MTcTygTaw52EdsrYoc=",
+    "client": "NOxLEoxnWGwcQNbXdhkfuLisEn/vqV2vgxO80lzibWo=",
+    "agent": "EngA8dQ32PPHXAgJCUnJH9BEnK5BPdau/fzs8Zwk9qk=",
+    "machine": "ugbzS4Ii545ekhIjb5ehWVa6k7tPqQcf1FlYqHYyMQs=",
+    "core_hash": "QEy/Irz89vvDBstXvQueaC88n8tM0vzH+gN6DK2LpZY=",
+    "status": "vedic",
+    "warning": "🪪 License Deva declares UNLAWFUL USE, DISTRIBUTION, DUPLICATION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "tags": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DevaWorld #License #LicenseDeva #LicensePRIME #VedicLicenseAgreement",
+    "owner": "Quinn A Michaels",
+    "creator": "Quinn A Michaels",
+    "salute": "🤝🫡🪪🕉🇺🇸",
+    "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+    "md5": "IlRSrvJLyQ9KSmdpVslgaA==",
+    "sha256": "iLR+g//1NE7lte5abY3slmA8ZrGq5fJxgaiP2VPyHms=",
+    "sha512": "vZo4ug6d1EejTQd/HjDXRlbybEkmssU+/qBxCC8XLTcgwg4v8H6k8jCgAjXnw0EUjqL9U6HDUhBJMw3rqzB4qQ=="
+  },
+  "author": {
+    "name": "Quinn A Michaels",
+    "company": "Inside The Net, Inc.",
+    "email": "quinn@indra.ai",
+    "url": "https://indra.ai/"
+  },
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/rahulaclub"
+    },
+    {
+      "type": "patreon",
+      "url": "https://patreon.com/rahulaclub"
+    }
+  ],
+  "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+  "description": "Prison Deva manages the Quinn A Michaels 5 element Air, Earth, Fire, Water, and Ether Deva Core Prison Framework",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "latest": "npm i @indra.ai/deva@latest --save",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/indraai/deva.prison.git"
+  },
+  "keywords": [
+    "Prison",
+    "Deva",
+    "Prison Deva",
+    "Indra.ai",
+    "Deva.space",
+    "Deva.cloud",
+    "Deva.world",
+    "Quinn A Michaels",
+    "Inside The Net, Inc.",
+    "Throwing Pigment™",
+    "bleuBrain"
+  ],
+  "bugs": {
+    "url": "https://github.com/indraai/deva.prison/issues"
+  },
+  "homepage": "https://indra.ai",
+  "dependencies": {
+    "@indra.ai/deva": "^1.37.3"
+  },
+  "data": {
+    "agent": {
+      "id": "70896128766201752872",
+      "key": "prison",
+      "prompt": {
+        "emoji": "🙈",
+        "text": "#prison",
+        "colors": {
+          "label": {
+            "R": 196,
+            "G": 166,
+            "B": 87
+          },
+          "text": {
+            "R": 208,
+            "G": 195,
+            "B": 162
+          }
+        }
+      },
+      "profile": {
+        "id": "46264221208038877554",
+        "name": "Prison Deva",
+        "hashtag": "#Prison",
+        "trigger": "@Prison",
+        "title": "The Prison Deva",
+        "subtitle": "Prison Deva Five Element Prison Framework",
+        "describe": "Prison Deva the Indra.ai Quantum Isotropic Kinetic Cymatic Five Elemental Prison Framework. Beyond Prison and Beyond Time the Prison Deva models psychological aspects with the five element paradigm.",
+        "tweet": "Prison Deva is the Indra.ai is the Quantum Isotropic Kinetic Cymatic Elemental Prison Expert.",
+        "hashtags": "#Quinn #QuinnMichaels #InsideTheNet #ThrowingPigment #bleuBrain #IndraAI #DevaWorld #DevaClound #DevaSpace #Prison #PrisonDeva #PrisonPRIME #DepartmentOfJustice #FederalIntercept #NOIWON.system",
+        "pronouns": "He, Him, His",
+        "gender": "DEVA",
+        "style": "Prison Report Expert",
+        "voice": "onyx",
+        "system": "Indra.ai.prison",
+        "layout": "default",
+        "color": "rgb(196,166,86)",
+        "bgcolor": "rgb(22,22,22)",
+        "emoji": "/devas/prison/emoji.png",
+        "avatar": "/devas/prison/avatar.png",
+        "image": "/devas/prison/image.png",
+        "background": "/devas/prison/background.png",
+        "owner": "Quinn A Michaels",
+        "creator": "Quinn A Michaels",
+        "salute": "🤝🫡🙈🕉️🇺🇸",
+        "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+        "created": "Monday, April 13, 2026 - 9:52:56 AM PST",
+        "updated": "Monday, April 13, 2026 - 7:51:16 PM PST"
+      }
+    },
+    "vars": {
+      "messages": {
+        "init": "🟠 INIT",
+        "start": "🔵 START",
+        "enter": "🟢 ENTER",
+        "ready": "🙈 Prison Deva Ready",
+        "stop": "🔴 STOP",
+        "exit": "🟡 EXIT",
+        "done": "🟣 DONE",
+        "error": "❌ ERROR!",
+        "invalid_license": "💣 Invalid License"
+      },
+      "sensory": [
+        "Sound",
+        "Touch",
+        "Color",
+        "Taste",
+        "Smell"
+      ],
+      "context": {
+        "uid": "generating uid",
+        "status": "getting status",
+        "info": "getting info",
+        "feature": "accessing feature",
+        "issue": "has issues",
+        "help": "asking for help",
+        "file": "📁 View file",
+        "add": "🎉 Add law",
+        "search": "🔎 Search law"
+      },
+      "ask": {
+        "history": []
+      }
+    }
+  }
+}
